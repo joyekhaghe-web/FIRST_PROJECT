@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #222;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #0b6dbb22;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #0b6dbb;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #0b6dbb;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background-color: #0b6dbb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
